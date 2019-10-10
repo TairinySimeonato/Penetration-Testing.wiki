@@ -10,11 +10,11 @@
 
 # Services
 
-* ssh
-* http
-* https
-* ftp
-* telnet
-* smtp
-* smb
-* netbios
+* SSH
+* HTTP(S)
+* FTP
+* TELNET
+* SMTP
+* SMB
+* NETBIOS
+* SNMP
