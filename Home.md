@@ -1,4 +1,4 @@
-Penetration Testing phases: 
+# Penetration Testing phases: 
 
 1. [Reconnaissance](https://github.com/TairinySimeonato/Penetration-Testing/wiki/Reconnaissance)
 2. [Scanning and Enumeration](https://github.com/TairinySimeonato/Penetration-Testing/wiki/Scanning-and-Enumeration)
@@ -7,3 +7,14 @@ Penetration Testing phases:
 5. [Maintaining Access](https://github.com/TairinySimeonato/Penetration-Testing/wiki/Maintaining-Access)
 6. [Covering Your Tracks](https://github.com/TairinySimeonato/Penetration-Testing/wiki/Covering-Your-Tracks)
 
+
+# Services
+
+* ssh
+* http
+* https
+* ftp
+* telnet
+* smtp
+* smb
+* netbios
