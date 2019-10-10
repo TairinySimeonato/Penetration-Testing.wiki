@@ -1,4 +1,4 @@
-6 phases of pentest:
+Penetration Testing phases: 
 
 1. Reconnaissance
 2. Scanning and Enumeration
